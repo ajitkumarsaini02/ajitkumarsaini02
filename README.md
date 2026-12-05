@@ -96,12 +96,12 @@ const ajit = {
 
 | Domain | Technologies & Competencies |
 | :--- | :--- |
-| **Languages** | C++, C, Java (Java 17), Python, JavaScript (ES6+), SQL |
-| **Frontend** | React.js (React 19), Vite, TailwindCSS, HTML5, CSS3, DOM API, Framer Motion, Responsive UI |
-| **Backend & Cloud** | Node.js, Express.js, Spring Boot, RESTful APIs, JWT Authentication, Bcrypt, Helmet, AWS S3 / EC2 |
-| **Databases** | MongoDB (Mongoose), MySQL, Database Design, Indexing |
-| **Core CS** | Data Structures & Algorithms (DSA), OOP, DBMS, Operating Systems, Computer Networks |
-| **Tools & Platforms** | Git, GitHub, VS Code, Postman, Chrome DevTools, Netlify, Vercel, Render |
+| 💻 **Languages** | C++, C, Java (Java 17), Python, JavaScript (ES6+), SQL |
+| 🎨 **Frontend** | React.js (React 19), Vite, TailwindCSS, HTML5, CSS3, DOM API, Framer Motion, Responsive UI |
+| ⚙️ **Backend & Cloud** | Node.js, Express.js, Spring Boot, RESTful APIs, JWT Authentication, Bcrypt, Helmet, AWS S3 / EC2 |
+| 🗄️ **Databases** | MongoDB (Mongoose), MySQL, Database Design, Indexing |
+| 🧠 **Core CS** | Data Structures & Algorithms (DSA), OOP, DBMS, Operating Systems, Computer Networks |
+| 🛠️ **Tools & Platforms** | Git, GitHub, VS Code, Postman, Chrome DevTools, Netlify, Vercel, Render |
 
 </details>
 
@@ -113,11 +113,11 @@ const ajit = {
 
 | Project | Tech Stack | Live Links | Key Highlights |
 | :--- | :--- | :--- | :--- |
-| **Retail Inventory & Supply Chain ERP** | `Spring Boot` `Java 17` `Spring Security` `MySQL` `React 19` `Vite` `TailwindCSS v4` `JWT` | [Live Demo](https://rims-erp.vercel.app/login) \| [GitHub](https://github.com/ajitkumarsaini02/retail-inventory-management-system) | Enterprise ERP featuring multi-hub warehouse telemetry, RBAC (Admin/Operator), real-time reorder alerts, automated procurement sync, and Ctrl+K command palette. |
-| **CodeTrack — Multi-Platform DSA Tracker** | `React.js` `Node.js` `Express.js` `MongoDB` `JWT Auth` `Vercel` `Render` | [Live Demo](https://github.com/ajitkumarsaini02) \| [GitHub](https://github.com/ajitkumarsaini02) | Full-stack MERN dashboard syncing live ratings, solved counts, and daily streaks across LeetCode, Codeforces, CodeChef, GFG, & GitHub. Features 2,500+ curated problems across a 22-phase roadmap. |
-| **TaskMaster — Productivity Suite** | `JavaScript (ES6+)` `HTML5` `CSS3` `LocalStorage` `Netlify` | [Live Demo](https://taskmaster-ajit.netlify.app) \| [GitHub](https://github.com/ajitkumarsaini02/taskmaster) | Zero-backend task manager with real-time filtering, keyword search, dark/light theme, priority sorting, and 90+ Google Lighthouse score. |
-| **Developer Portfolio Website** | `React.js` `Vite` `Framer Motion` `HTML5 Canvas` `Lucide Icons` | [Live Demo](https://ajit-kumar-saini-portfolio.vercel.app) \| [GitHub](https://github.com/ajitkumarsaini02/portfolio-website) | Modern interactive portfolio engineered with custom canvas particle physics, real-time live coding stats integration, certificate showcase modal, and theme engine. |
-| **EchoStream Media Player** | `JavaScript` `HTML5 Web Audio API` `CSS3 Flexbox` `Netlify` | [Live Demo](https://echostream-media-player.netlify.app/) \| [GitHub](https://github.com/ajitkumarsaini02/EchoStream-Media-Player) | Responsive audio player with real-time Web Audio API spectrum visualizer, dynamic queueing, scrubber controls, and glassmorphic design. |
+| 📦 **Retail Inventory & Supply Chain ERP** | `Spring Boot` `Java 17` `Spring Security` `MySQL` `React 19` `Vite` `TailwindCSS v4` `JWT` | 🚀 [Live Demo](https://rims-erp.vercel.app/login) \| 💻 [GitHub](https://github.com/ajitkumarsaini02/retail-inventory-management-system) | Enterprise ERP featuring multi-hub warehouse telemetry, RBAC (Admin/Operator), real-time reorder alerts, automated procurement sync, and Ctrl+K command palette. |
+| 📊 **CodeTrack — Multi-Platform DSA Tracker** | `React.js` `Node.js` `Express.js` `MongoDB` `JWT Auth` `Vercel` `Render` | 🚀 [Live Demo](https://github.com/ajitkumarsaini02) \| 💻 [GitHub](https://github.com/ajitkumarsaini02) | Full-stack MERN dashboard syncing live ratings, solved counts, and daily streaks across LeetCode, Codeforces, CodeChef, GFG, & GitHub. Features 2,500+ curated problems across a 22-phase roadmap. |
+| ✅ **TaskMaster — Productivity Suite** | `JavaScript (ES6+)` `HTML5` `CSS3` `LocalStorage` `Netlify` | 🚀 [Live Demo](https://taskmaster-ajit.netlify.app) \| 💻 [GitHub](https://github.com/ajitkumarsaini02/taskmaster) | Zero-backend task manager with real-time filtering, keyword search, dark/light theme, priority sorting, and 90+ Google Lighthouse score. |
+| 🌐 **Developer Portfolio Website** | `React.js` `Vite` `Framer Motion` `HTML5 Canvas` `Lucide Icons` | 🚀 [Live Demo](https://ajit-kumar-saini-portfolio.vercel.app) \| 💻 [GitHub](https://github.com/ajitkumarsaini02/portfolio-website) | Modern interactive portfolio engineered with custom canvas particle physics, real-time live coding stats integration, certificate showcase modal, and theme engine. |
+| 🎧 **EchoStream Media Player** | `JavaScript` `HTML5 Web Audio API` `CSS3 Flexbox` `Netlify` | 🚀 [Live Demo](https://echostream-media-player.netlify.app/) \| 💻 [GitHub](https://github.com/ajitkumarsaini02/EchoStream-Media-Player) | Responsive audio player with real-time Web Audio API spectrum visualizer, dynamic queueing, scrubber controls, and glassmorphic design. |
 
 </div>
 
@@ -129,10 +129,10 @@ const ajit = {
 
 | Platform | Solved Problems | Rating / Level | Profile Link |
 | :---: | :---: | :---: | :---: |
-| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | <!--LEETCODE_PROBLEMS-->**758+** Problems<!--/LEETCODE_PROBLEMS--> | <!--LEETCODE_RATING-->**1737 Rating** *(Peak: 1753, Top 12%)*<!--/LEETCODE_RATING--> | [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
-| <img src="https://cdn.simpleicons.org/codechef/white" width="20" height="20" /> **CodeChef** | <!--CODECHEF_PROBLEMS-->**703+** Problems<!--/CODECHEF_PROBLEMS--> | <!--CODECHEF_RATING-->**2-Star (★★)** *(Rating: 1577, Peak: 1577)*<!--/CODECHEF_RATING--> | [View Profile](https://www.codechef.com/users/ajitsaini94) |
-| <img src="https://cdn.simpleicons.org/codeforces" width="20" height="20" /> **Codeforces** | <!--CODEFORCES_PROBLEMS-->**39+** Problems<!--/CODEFORCES_PROBLEMS--> | <!--CODEFORCES_RATING-->**Rating: 1120**<!--/CODEFORCES_RATING--> | [View Profile](https://codeforces.com/profile/ajitkumarsaini02) |
-| <img src="https://cdn.simpleicons.org/geeksforgeeks" width="20" height="20" /> **GeeksforGeeks** | <!--GFG_PROBLEMS-->**119+** Problems<!--/GFG_PROBLEMS--> | Active Practice | [View Profile](https://www.geeksforgeeks.org/profile/ajitkumarsaini02?tab=activity) |
+| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | <!--LEETCODE_PROBLEMS-->**758+** Problems<!--/LEETCODE_PROBLEMS--> | <!--LEETCODE_RATING-->**1737 Rating** *(Peak: 1753, Top 12%)*<!--/LEETCODE_RATING--> | 🔗 [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
+| <img src="https://cdn.simpleicons.org/codechef/white" width="20" height="20" /> **CodeChef** | <!--CODECHEF_PROBLEMS-->**703+** Problems<!--/CODECHEF_PROBLEMS--> | <!--CODECHEF_RATING-->**2-Star (★★)** *(Rating: 1577, Peak: 1577)*<!--/CODECHEF_RATING--> | 🔗 [View Profile](https://www.codechef.com/users/ajitsaini94) |
+| <img src="https://cdn.simpleicons.org/codeforces" width="20" height="20" /> **Codeforces** | <!--CODEFORCES_PROBLEMS-->**39+** Problems<!--/CODEFORCES_PROBLEMS--> | <!--CODEFORCES_RATING-->**Rating: 1120**<!--/CODEFORCES_RATING--> | 🔗 [View Profile](https://codeforces.com/profile/ajitkumarsaini02) |
+| <img src="https://cdn.simpleicons.org/geeksforgeeks" width="20" height="20" /> **GeeksforGeeks** | <!--GFG_PROBLEMS-->**119+** Problems<!--/GFG_PROBLEMS--> | 🔥 Active Practice | 🔗 [View Profile](https://www.geeksforgeeks.org/profile/ajitkumarsaini02?tab=activity) |
 
 </div>
 
@@ -215,7 +215,7 @@ const ajit = {
 
 <div align="center">
 
-💬 *Open to software engineering internships, full-stack collaborations, and developer opportunities.*
+💬 *Open to software engineering internships, full-stack collaborations, and exciting developer opportunities!* 🚀
 
 </div>
 
@@ -240,6 +240,6 @@ const ajit = {
   <img src="https://img.shields.io/badge/Powered%20by-Consistency-brightgreen?style=for-the-badge" />
 </p>
 
-**Crafted with passion by [Ajit Kumar Saini](https://ajit-kumar-saini-portfolio.vercel.app)**
+✨ **Crafted with ❤️ & passion by [Ajit Kumar Saini](https://ajit-kumar-saini-portfolio.vercel.app)** 🚀
 
 </div>
