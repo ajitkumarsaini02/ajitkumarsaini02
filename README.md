@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,5,6&height=220&section=header&text=Ajit%20Kumar%20Saini&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20MERN%20Developer%20|%20DSA%20&%20Competitive%20Programmer%20|%20Open%20Source%20Contributor&descAlignY=55&descSize=17" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=950&height=90&lines=Hey+There!+I'm+Ajit+Kumar+Saini;Full-Stack+MERN+Developer+%26+React+Specialist;1400%2B+Problems+Solved+Across+LeetCode+%26+CodeChef;GSSoC+2026+Open+Source+Contributor;Open+to+Software+Engineering+Internships" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=950&height=90&lines=Hey+There!+I'm+Ajit+Kumar+Saini;Full-Stack+MERN+Developer+%26+React+Specialist;1600%2B+Problems+Solved+Across+LeetCode+%26+CodeChef;GSSoC+2026+Open+Source+Contributor;Open+to+Software+Engineering+Internships" />
 
 <p align="center">
   <a href="https://ajit-kumar-saini-portfolio.vercel.app" target="_blank">
@@ -46,10 +46,10 @@ const ajit = {
   location: "Ghaziabad, Uttar Pradesh, India 🇮🇳",
   stack: ["React 19", "Node.js", "Express.js", "MongoDB", "Spring Boot", "MySQL"],
   dsaMetrics: {
-    totalSolved: "1,400+ across all coding platforms",
-    leetcode: "690+ Solved | Contest Rating: 1664 (Peak: 1679, Top 17%)",
-    codechef: "2★ Coder (Rating: 1455, Peak: 1461) | 680+ Solved",
-    contests: "60+ Contests & Hackathons"
+    totalSolved: "1,600+ across all coding platforms",
+    leetcode: "758+ Solved | Contest Rating: 1737 (Peak: 1753, Top 12%)",
+    codechef: "2★ Coder (Rating: 1577, Peak: 1577) | 703+ Solved",
+    contests: "75+ Contests & Hackathons"
   },
   status: "Actively seeking Software Engineering Internships & Full-Stack roles "
 };
@@ -59,7 +59,7 @@ const ajit = {
 
 * 🎓 **B.Tech in Computer Science & Engineering** at **ABES Engineering College, Ghaziabad** .
 * 💻 **Full-Stack Developer**: Experienced in architecting robust **MERN** applications, **Spring Boot** microservices, and interactive **React** web apps.
-* 🧠 **Problem Solving**: **1,400+ DSA problems solved** across platforms with **60+ contests attended** (**LeetCode 1664 Rating**, **CodeChef 2★**).
+* 🧠 **Problem Solving**: **<!--TOTAL_SOLVED-->1,600+ DSA problems solved<!--/TOTAL_SOLVED-->** across platforms with **<!--TOTAL_CONTESTS-->75+ contests attended<!--/TOTAL_CONTESTS-->** (<!--QUICK_LC_RATING-->**LeetCode 1737 Rating**<!--/QUICK_LC_RATING-->, <!--QUICK_CC_STAR-->**CodeChef 2★**<!--/QUICK_CC_STAR-->).
 * 🎯 **Live Portfolio**: Explore all live demos and interactive credentials at **[ajit-kumar-saini-portfolio.vercel.app](https://ajit-kumar-saini-portfolio.vercel.app)**.
 
 ---
@@ -129,10 +129,10 @@ const ajit = {
 
 | Platform | Solved Problems | Rating / Level | Profile Link |
 | :---: | :---: | :---: | :---: |
-| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | **690+** Problems | **1664 Rating** *(Peak: 1679, Top 17%)* | [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
-| <img src="https://cdn.simpleicons.org/codechef/white" width="20" height="20" /> **CodeChef** | **680+** Problems | **2-Star (★★)** *(Rating: 1455, Peak: 1461)* | [View Profile](https://www.codechef.com/users/ajitsaini94) |
-| <img src="https://cdn.simpleicons.org/codeforces" width="20" height="20" /> **Codeforces** | **26+** Problems | **Rating: 668** | [View Profile](https://codeforces.com/profile/ajitkumarsaini02) |
-| <img src="https://cdn.simpleicons.org/geeksforgeeks" width="20" height="20" /> **GeeksforGeeks** | **89+** Problems | Active Practice | [View Profile](https://www.geeksforgeeks.org/profile/ajitkumarsaini02?tab=activity) |
+| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | <!--LEETCODE_PROBLEMS-->**758+** Problems<!--/LEETCODE_PROBLEMS--> | <!--LEETCODE_RATING-->**1737 Rating** *(Peak: 1753, Top 12%)*<!--/LEETCODE_RATING--> | [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
+| <img src="https://cdn.simpleicons.org/codechef/white" width="20" height="20" /> **CodeChef** | <!--CODECHEF_PROBLEMS-->**703+** Problems<!--/CODECHEF_PROBLEMS--> | <!--CODECHEF_RATING-->**2-Star (★★)** *(Rating: 1577, Peak: 1577)*<!--/CODECHEF_RATING--> | [View Profile](https://www.codechef.com/users/ajitsaini94) |
+| <img src="https://cdn.simpleicons.org/codeforces" width="20" height="20" /> **Codeforces** | <!--CODEFORCES_PROBLEMS-->**39+** Problems<!--/CODEFORCES_PROBLEMS--> | <!--CODEFORCES_RATING-->**Rating: 1120**<!--/CODEFORCES_RATING--> | [View Profile](https://codeforces.com/profile/ajitkumarsaini02) |
+| <img src="https://cdn.simpleicons.org/geeksforgeeks" width="20" height="20" /> **GeeksforGeeks** | <!--GFG_PROBLEMS-->**119+** Problems<!--/GFG_PROBLEMS--> | Active Practice | [View Profile](https://www.geeksforgeeks.org/profile/ajitkumarsaini02?tab=activity) |
 
 </div>
 
