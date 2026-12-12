@@ -47,7 +47,7 @@ const ajit = {
   stack: ["React 19", "Node.js", "Express.js", "MongoDB", "Spring Boot", "MySQL"],
   dsaMetrics: {
     totalSolved: "1,600+ across all coding platforms",
-    leetcode: "767+ Solved | Contest Rating: 1765 (Peak: 1765, Top 11%)",
+    leetcode: "768+ Solved | Contest Rating: 1765 (Peak: 1765, Top 11%)",
     codechef: "2★ Coder (Rating: 1570, Peak: 1570) | 708+ Solved",
     contests: "75+ Contests & Hackathons"
   },
@@ -129,9 +129,9 @@ const ajit = {
 
 | Platform | Solved Problems | Rating / Level | Profile Link |
 | :---: | :---: | :---: | :---: |
-| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | <!--LEETCODE_PROBLEMS-->**767+** Problems<!--/LEETCODE_PROBLEMS--> | <!--LEETCODE_RATING-->**1765 Rating** *(Peak: 1765, Top 11%)*<!--/LEETCODE_RATING--> | 🔗 [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
+| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | <!--LEETCODE_PROBLEMS-->**768+** Problems<!--/LEETCODE_PROBLEMS--> | <!--LEETCODE_RATING-->**1765 Rating** *(Peak: 1765, Top 11%)*<!--/LEETCODE_RATING--> | 🔗 [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
 | <img src="https://cdn.simpleicons.org/codechef/white" width="20" height="20" /> **CodeChef** | <!--CODECHEF_PROBLEMS-->**708+** Problems<!--/CODECHEF_PROBLEMS--> | <!--CODECHEF_RATING-->**2-Star (★★)** *(Rating: 1570, Peak: 1570)*<!--/CODECHEF_RATING--> | 🔗 [View Profile](https://www.codechef.com/users/ajitsaini94) |
-| <img src="https://cdn.simpleicons.org/codeforces" width="20" height="20" /> **Codeforces** | <!--CODEFORCES_PROBLEMS-->**39+** Problems<!--/CODEFORCES_PROBLEMS--> | <!--CODEFORCES_RATING-->**Rating: 1120**<!--/CODEFORCES_RATING--> | 🔗 [View Profile](https://codeforces.com/profile/ajitkumarsaini02) |
+| <img src="https://cdn.simpleicons.org/codeforces" width="20" height="20" /> **Codeforces** | <!--CODEFORCES_PROBLEMS-->**42+** Problems<!--/CODEFORCES_PROBLEMS--> | <!--CODEFORCES_RATING-->**Rating: 1120**<!--/CODEFORCES_RATING--> | 🔗 [View Profile](https://codeforces.com/profile/ajitkumarsaini02) |
 | <img src="https://cdn.simpleicons.org/geeksforgeeks" width="20" height="20" /> **GeeksforGeeks** | <!--GFG_PROBLEMS-->**119+** Problems<!--/GFG_PROBLEMS--> | 🔥 Active Practice | 🔗 [View Profile](https://www.geeksforgeeks.org/profile/ajitkumarsaini02?tab=activity) |
 
 </div>
