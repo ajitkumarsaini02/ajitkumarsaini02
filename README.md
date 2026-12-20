@@ -47,7 +47,7 @@ const ajit = {
   stack: ["React 19", "Node.js", "Express.js", "MongoDB", "Spring Boot", "MySQL"],
   dsaMetrics: {
     totalSolved: "1,600+ across all coding platforms",
-    leetcode: "777+ Solved | Contest Rating: 1787 (Peak: 1787, Top 10%)",
+    leetcode: "780+ Solved | Contest Rating: 1787 (Peak: 1787, Top 10%)",
     codechef: "2★ Coder (Rating: 1574, Peak: 1574) | 708+ Solved",
     contests: "80+ Contests & Hackathons"
   },
@@ -129,7 +129,7 @@ const ajit = {
 
 | Platform | Solved Problems | Rating / Level | Profile Link |
 | :---: | :---: | :---: | :---: |
-| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | <!--LEETCODE_PROBLEMS-->**777+** Problems<!--/LEETCODE_PROBLEMS--> | <!--LEETCODE_RATING-->**1787 Rating** *(Peak: 1787, Top 10%)*<!--/LEETCODE_RATING--> | 🔗 [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
+| <img src="https://cdn.simpleicons.org/leetcode" width="20" height="20" /> **LeetCode** | <!--LEETCODE_PROBLEMS-->**780+** Problems<!--/LEETCODE_PROBLEMS--> | <!--LEETCODE_RATING-->**1787 Rating** *(Peak: 1787, Top 10%)*<!--/LEETCODE_RATING--> | 🔗 [View Profile](https://leetcode.com/u/ajitkumarsaini02) |
 | <img src="https://cdn.simpleicons.org/codechef/white" width="20" height="20" /> **CodeChef** | <!--CODECHEF_PROBLEMS-->**708+** Problems<!--/CODECHEF_PROBLEMS--> | <!--CODECHEF_RATING-->**2-Star (★★)** *(Rating: 1574, Peak: 1574)*<!--/CODECHEF_RATING--> | 🔗 [View Profile](https://www.codechef.com/users/ajitsaini94) |
 | <img src="https://cdn.simpleicons.org/codeforces" width="20" height="20" /> **Codeforces** | <!--CODEFORCES_PROBLEMS-->**42+** Problems<!--/CODEFORCES_PROBLEMS--> | <!--CODEFORCES_RATING-->**Rating: 1141**<!--/CODEFORCES_RATING--> | 🔗 [View Profile](https://codeforces.com/profile/ajitkumarsaini02) |
 | <img src="https://cdn.simpleicons.org/geeksforgeeks" width="20" height="20" /> **GeeksforGeeks** | <!--GFG_PROBLEMS-->**119+** Problems<!--/GFG_PROBLEMS--> | 🔥 Active Practice | 🔗 [View Profile](https://www.geeksforgeeks.org/profile/ajitkumarsaini02?tab=activity) |
